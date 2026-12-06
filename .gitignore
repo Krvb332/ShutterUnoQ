@@ -1,0 +1,8 @@
+native/.venv/
+*.npy
+*.npz
+native/shade_memory.json
+native/exposure.txt
+native/vision.log
+__pycache__/
+.DS_Store

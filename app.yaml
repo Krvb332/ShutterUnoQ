@@ -1,0 +1,4 @@
+name: Obloane
+description: Camera recunoaste obiectul si deschide doar oblonul din dreptul lui.
+ports:
+  - 8001  # servo relay (python/main.py), called by native/vision.py
